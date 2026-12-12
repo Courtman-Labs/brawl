@@ -10,4 +10,6 @@ Ein Arena-Kampfspiel für den Browser (von oben gesehen). Läuft komplett in ein
 - Tablet: Joystick links zum Laufen, roter Knopf = Schlagen, gelber Knopf = Power-Angriff (antippen zielt automatisch, ziehen zielt selbst).
 - PC: WASD/Pfeiltasten, Maus zum Zielen, Klick/Leertaste = Schlagen, E/Rechtsklick = Power, P = Pause.
 
+Jeder besiegte Gegner bringt 1 grünes Karo. Für 15 Karos gibt es jeden Kämpfer in Gold (im Menü „Kämpfer“).
+
 Der Spielstand wird nur im jeweiligen Browser gespeichert.
